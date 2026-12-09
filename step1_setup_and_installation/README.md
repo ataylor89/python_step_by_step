@@ -14,11 +14,11 @@ In this readme file (the first step of our step-by-step tutorial), we can talk a
 
 It helps to point out that I'm using a MacBook Pro.
 
-If I click on the Apple logo in the left corner of my menu bar, and then I click on About This Mac, it shows what operating system and chip I'm using.
+If I click on the Apple logo in the left corner of my menu bar, at the top of my screen, and then I click on About This Mac, it shows what operating system and chip I'm using.
 
-I click on the Finder icon, in the left corner of my Dock, go to Applications, Utilities, and click on Terminal.
+Then I can click on the Finder icon, in the left corner of my Dock, go to Applications, Utilities, and click on Terminal.
 
-It opens a Terminal window, and puts it in focus.
+It opens a new Terminal window, and puts it into focus.
 
 I type the following commands in Terminal:
 
