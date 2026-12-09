@@ -124,3 +124,62 @@ Ok, so far so good.
 If all went well, Python was installed onto our system.
 
 Now, let's verify that it got installed.
+
+## Verify that Python got installed
+
+To verify that Python got installed, we can open a new Terminal window.
+
+We can click on Finder in the bottom left of our Dock, go to Applications, Utilities, and then click on the Terminal icon.
+
+This should cause a new Terminal window to appear on our screen.
+
+Then we can type the following command in Terminal:
+
+    % python3 --version
+    Python 3.10.1
+
+You can see that we installed version 3.10.1 of Python.
+
+(Before, I used the variables r and s, but now I'm using a specific version as an example.)
+
+We can also inspect our ~./zprofile file, which was updated by the installer.
+
+Here are the contents of my ~./zprofile file.
+
+    % cat ~/.zprofile
+    # Creating aliases for python3 and pip3
+    alias python="python3"
+    alias pip="pip3"
+    # Setting PATH for Python 3.10
+    # The original version is saved in .zprofile.pysave
+    PATH="/Library/Frameworks/Python.framework/Versions/3.10/bin:${PATH}"
+    export PATH
+
+The ~./zprofile file is a configuration file for zshell (abbreviated zsh).
+
+In the first three lines, I create aliases for python3 and pip3.
+
+In the next four lines, I add Python version 3.10.1 to my PATH variable.
+
+When we run a command in Terminal, it searches our PATH variable for a folder that contains the command as a program. If it finds one, then it runs the program in that folder. It does this after it finds a match, and it only does this once (it stops after the first match).
+
+This is what happens when we run the command "python3" in Terminal.
+
+It searches our PATH variable for a directory that contains python3, and it discovers that the directory "/Library/Frameworks/Python.framework/Versions/3.10/bin" contains the desired program.
+
+Then, it runs the program inside this folder.
+
+You can even try running it directly, by qualifying the full path.
+
+    % /Library/Frameworks/Python.framework/Versions/3.10/bin/python3 --version
+    Python 3.10.1
+
+It's a lot easier to type python3. But I wanted to show how it works.
+
+Ok, I think we're done.
+
+We verified that version 3.10.1 of Python was installed.
+
+But remember, this process works for any version.
+
+Initially, I used the variables r and s to indicate that we can use this process to download any version of Python.
