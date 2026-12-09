@@ -14,9 +14,9 @@ In this readme file (the first step of our step-by-step tutorial), we can talk a
 
 It helps to point out that I'm using a MacBook Pro.
 
-If I click on the Apple logo in the upper left corner of my menu bar, and then click on About This Mac, it shows what operating system and chip I'm using.
+If I click on the Apple logo in the left corner of my menu bar, and then I click on About This Mac, it shows what operating system and chip I'm using.
 
-Then I can click on the Finder icon, in the bottom left corner of my Dock, go to Applications, Utilities, and click on Terminal.
+I click on the Finder icon, in the left corner of my Dock, go to Applications, Utilities, and click on Terminal.
 
 It opens a Terminal window, and puts it in focus.
 
@@ -36,14 +36,14 @@ I type the following commands in Terminal:
     # You can see that I have five different versions installed
     # The current version is 3.x.y, as indicated by the command "python3 --version"
 
-    # If you type the command "ls -als /Library/Frameworks/Python.framework/Versions/Current/bin"
-    # you'll find that python3 is an alias that maps to a specific version, python3.x.y
+    # If you type the command "ls -l /Library/Frameworks/Python.framework/Versions/Current"
+    # you'll find that Current is a symbolic link that refers to python3.x.y
 
 Ok, this part is done.
 
 We confirmed that versions 3.t, 3.u, 3.v, 3.w, and 3.x are already installed.
 
-The current version, which is aliased by python3, is version 3.x.y.
+The current version is 3.x.y.
 
 ## What if Python is not already installed?
 
@@ -79,7 +79,7 @@ If you're using macOS, like me, you can click on macOS.
 
 This should open a page with the header text "Python Releases for macOS".
 
-You can read through the list of Stable Releases and choose whichever release you want. That is, you can choose whichever version you want.
+You can read through the list of Stable Releases and choose the release/version that you want.
 
 For example, you can choose Python version 3.10.1, which was released on December 6, 2021.
 
@@ -87,7 +87,7 @@ If you opt for version 3.10.1, then 3.r.s would stand for 3.10.1 (the variable r
 
 You might ask, "Why do you go to the trouble of using variables?"
 
-It's for a couple reasons.
+It's for a couple of reasons.
 
 First, I don't want to share what versions of Python I use.
 
@@ -95,7 +95,7 @@ That information is a little private.
 
 Second, I don't want to bias my reader by recommending a specific version.
 
-You might ask, "What goes through your head when you choose a version?"
+In addition, you might ask, "What goes through your head when you choose a version?"
 
 This is a good question.
 
@@ -115,9 +115,13 @@ We can proceed through the series of prompts until we reach the last prompt, whi
 
 Then we can click on the "Install" button.
 
-When it prompts us for our password, we can enter our password or use Touch ID to authenticate. (It might require an administrator account.)
+When it prompts us for our password, we can enter our password or use Touch ID to authenticate.
 
-After it has finished installing, it opens a folder called Python 3.10. (Bear in mind that we are using Python 3.10.1 as an example.)
+(It might require an administrator account.)
+
+After it has finished installing, it opens a folder called Python 3.10.
+
+(Bear in mind that we are using Python 3.10.1 as an example.)
 
 Ok, so far so good.
 
@@ -129,7 +133,7 @@ Now, let's verify that it got installed.
 
 To verify that Python got installed, we can open a new Terminal window.
 
-We can click on Finder in the bottom left of our Dock, go to Applications, Utilities, and then click on the Terminal icon.
+We can click on Finder in the left corner of our Dock, go to Applications, Utilities, and then click on the Terminal icon.
 
 This should cause a new Terminal window to appear on our screen.
 
@@ -163,11 +167,9 @@ In the next four lines, I add Python version 3.10.1 to my PATH variable.
 
 When we run a command in Terminal, it searches our PATH variable for a folder that contains the command as a program. If it finds one, then it runs the program in that folder. It does this after it finds a match, and it only does this once (it stops after the first match).
 
-This is what happens when we run the command "python3" in Terminal.
+For example, when we run the command "python3" in Terminal, it searches our PATH variable for a directory that contains python3, and it discovers that the directory "/Library/Frameworks/Python.framework/Versions/3.10/bin" contains the desired program.
 
-It searches our PATH variable for a directory that contains python3, and it discovers that the directory "/Library/Frameworks/Python.framework/Versions/3.10/bin" contains the desired program.
-
-Then, it runs the program inside this folder.
+Then, it runs the desired program inside this folder.
 
 You can even try running it directly, by qualifying the full path.
 
