@@ -22,7 +22,7 @@ It opens a Terminal window, and puts it in focus.
 
 I type the following commands in Terminal:
 
-    % python --version
+    % python3 --version
     Python 3.x.y
 
     # I chose to hide my version number and call it 3.x.y
@@ -34,7 +34,7 @@ I type the following commands in Terminal:
     # Once again, I chose to hide my version numbers, and call them 3.t, 3.u, 3.v, 3.w, and 3.x
 
     # You can see that I have five different versions installed
-    # The current version is 3.x.y, as indicated by the command "python --version"
+    # The current version is 3.x.y, as indicated by the command "python3 --version"
 
     # If you type the command "ls -als /Library/Frameworks/Python.framework/Versions/Current/bin"
     # you'll find that python3 is an alias that maps to a specific version, python3.x.y
