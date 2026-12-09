@@ -26,8 +26,8 @@ I type the following commands in Terminal:
     Python 3.x.y
 
     # I chose to hide my version number and call it 3.x.y
-
     # Now let's see what other versions I have installed
+
     % ls /Library/Frameworks/Python.framework/Versions
     3.t	3.u	3.v	3.w	3.x	Current
 
