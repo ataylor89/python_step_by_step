@@ -95,7 +95,7 @@ That information is a little private.
 
 Second, I don't want to bias my reader by recommending a specific version.
 
-In addition, you might ask, "What goes through your head when you choose a version?"
+Also, you might ask, "What goes through your head when you choose a version?"
 
 This is a good question.
 
