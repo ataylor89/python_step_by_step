@@ -47,6 +47,24 @@ The current version, which is aliased by python3, is version 3.x.y.
 
 Let's assume, for the sake of this tutorial, that we want to install version 3.r.s.
 
+## What if Python is not already installed?
+
+I already have Python installed on my MacBook, as you can see above.
+
+But what if it's not already installed?
+
+I can simulate an environment where it's not already installed, by setting my PATH variable to an empty value.
+
+I can do this by typing the following commands in Terminal.
+
+    % python3 --version
+    Python 3.x.y
+    % export PATH=""
+    % python3 --version
+    zsh: command not found: python3
+
+If you get an error message like this, then it might mean that Python is not installed on your system, in which case we can install it.
+
 ## Installing version 3.r.s of Python
 
 Work in progress
